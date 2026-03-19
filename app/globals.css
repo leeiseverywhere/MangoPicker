@@ -1,0 +1,60 @@
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-bg: #F5F0E8;
+    --color-bg-card: #FFFFFF;
+    --color-bg-elevated: #FDFAF5;
+    --color-accent: #F0A500;
+    --color-accent-hover: #D99400;
+    --color-text: #1A1A1A;
+    --color-text-sub: #6B6560;
+    --color-border: #E5DFD5;
+
+    /* Category defaults */
+    --cat-monetizing: #8B5CF6;
+    --cat-monetizing-light: #F3EEFF;
+    --cat-health: #3D9A6B;
+    --cat-health-light: #E8F5EE;
+    --cat-mindfulness: #3B82F6;
+    --cat-mindfulness-light: #EFF6FF;
+    --cat-self-development: #F0A500;
+    --cat-self-dev-light: #FEF3DC;
+    --cat-learning: #EC4899;
+    --cat-learning-light: #FDF2F8;
+    --cat-life-admin: #6B7280;
+    --cat-life-admin-light: #F3F4F6;
+    --cat-personal: #14B8A6;
+    --cat-personal-light: #F0FDFA;
+  }
+
+  html, body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+@layer utilities {
+  .skeleton {
+    background: linear-gradient(90deg, #F5F0E8 25%, #FDF8F0 50%, #F5F0E8 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+  }
+
+  @keyframes shimmer {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+  }
+
+  .scrollbar-hide::-webkit-scrollbar { display: none; }
+  .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+}
